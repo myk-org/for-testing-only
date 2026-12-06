@@ -1,1 +1,1 @@
-e2e issue 1340 probe a commit 2 (stale needs-rebase cleanup under strict=false)
+e2e issue 1340 probe a commit 3 (strict=true adds needs-rebase)
