@@ -1,0 +1,7 @@
+root-approvers: false
+approvers:
+  - myakove
+  - rnetser
+reviewers:
+  - myakove
+  - rnetser
