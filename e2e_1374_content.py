@@ -11,8 +11,8 @@ def helper_two(items: list[str]) -> int:
     return sum(1 for item in items if item.strip())
 
 
+@pytest.mark.polarion("CNV-12414")
 def test_updated_rhel_image(admin_client):
-    """Polarion: CNV-12414"""
     image = helper_one(" registry.redhat.io/rhel9:latest ")
     assert image.startswith("registry.redhat.io/")
     assert helper_two([image, "rhel9"]) == 2
