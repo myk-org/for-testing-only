@@ -1,5 +1,10 @@
 header
-line-two-base
+line-two-pr
 line-three
 line-four
 footer
+<<<<<<< HEAD
+sample left
+=======
+sample right
+>>>>>>> feature
