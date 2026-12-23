@@ -1,0 +1,1 @@
+RootCoz E2E verification marker for issue #829 (AI chat flow).
