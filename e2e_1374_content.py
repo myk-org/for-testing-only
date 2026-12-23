@@ -11,8 +11,8 @@ def helper_two(items: list[str]) -> int:
     return sum(1 for item in items if item.strip())
 
 
-def test_updated_rhel_image(admin_client):
+def test_rhel_image_imported_digest(admin_client):
     """Polarion: CNV-12414"""
-    image = helper_one(" registry.redhat.io/rhel9:latest ")
-    assert image.startswith("registry.redhat.io/")
-    assert helper_two([image, "rhel9"]) == 2
+    image = helper_one(" registry.redhat.io/rhel9@sha256:abcdef123456 ")
+    assert "@sha256:" in image
+    assert helper_two([image, "rhel9", "digest"]) == 3
